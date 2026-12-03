@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Local databases: the published workshop.db is demo data for the live demo.
+# Keep real/local databases out of git:
+workshop.db.local
+*.db-journal
